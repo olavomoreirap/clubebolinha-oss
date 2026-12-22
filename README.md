@@ -90,9 +90,27 @@ npm install
 npm run dev
 ```
 
-**5. Entre** em `http://localhost:5173` com o usuário `admin` e a senha provisória. O site pede uma senha nova no primeiro login. As outras contas são criadas na tela **Admin**.
+**5. Entre** em `http://localhost:5173` com o usuário `admin` e a senha provisória. O site pede uma senha nova no primeiro login. Depois, siga os [primeiros passos no site](#primeiros-passos-no-site).
 
 A landing, em desenvolvimento, fica em `http://localhost:5173/landing/index.html`.
+
+## Primeiros passos no site
+
+**Para o admin: criar as contas dos amigos**
+
+1. Abra **Admin** no menu e clique em **Nova conta**.
+2. Escolha o usuário (3 a 30 letras, números, ponto, hífen ou sublinhado). A senha provisória já vem gerada.
+3. Copie a senha **antes** de criar e mande o usuário e a senha para a pessoa, no privado.
+
+Na mesma tela dá para redefinir uma senha esquecida (**Nova senha**), desativar uma conta, tornar alguém admin e preencher o ID do Discord de cada um.
+
+**Para cada jogador: o primeiro acesso**
+
+1. Entre com o usuário e a senha provisória.
+2. Crie sua senha: pelo menos 8 caracteres, com maiúscula, minúscula, número e caractere especial.
+3. Abra **Perfil** e vincule seu Riot ID, no formato `Nome#TAG`. **Sem ele você não entra em sorteio nenhum.**
+4. Ainda no Perfil, marque **Aparecer no ranking** e salve, se quiser. Vem desligado.
+5. Opcional: cadastre o ID do Discord para ser marcado no aviso de sorteio. Não é o seu @: é um número. No Discord, ligue o **Modo desenvolvedor** em **Configurações > Avançado**, clique com o botão direito no seu nome e escolha **Copiar ID do usuário**.
 
 ## Testes e build
 
