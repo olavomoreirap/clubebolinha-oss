@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "frontend": {
+      "root": "frontend/",
+      "framework": "vite",
+      "redirects": [
+        { "source": "/landing", "destination": "/", "permanent": false },
+        { "source": "/landing/", "destination": "/", "permanent": false }
+      ],
+      "rewrites": [
+        { "source": "/", "missing": [{ "type": "cookie", "key": "cb_on" }], "destination": "/landing/index.html" },
+        { "source": "/(.*)", "destination": "/app.html" }
+      ]
+    },
+    "backend": {
+      "root": "backend/",
+      "runtime": "container",
+      "entrypoint": "Dockerfile"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ],
+  "regions": ["gru1"],
+  "crons": [{ "path": "/api/internal/daily", "schedule": "0 9 * * *" }]
+}

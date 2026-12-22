@@ -1,0 +1,29 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.jks
+certs/
+certs.zip
+.claude/
+
+# Back
+backend/target/
+
+# Front
+frontend/node_modules/
+frontend/dist/
+
+# IDE / SO
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Programinha (C#)
+programinha/**/bin/
+programinha/**/obj/
+programinha/dist/
+*.exe

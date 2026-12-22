@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "./styles/ingot/theme.css";
+@import "./styles/ingot/loopo.css";
+@import "./styles/motion.css";
+@import "./styles/lib-easeui.css";
+@import "./styles/lib-beui.css";
+@import "./styles/ui-components.css";
+
+/* Ajustes do clube sobre o tema da Ingot: cinzas, acento azul da referência. */
+[data-system="loopo"] {
+  --fu-font: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --fu-font-mono: "Geist Mono Variable", ui-monospace, monospace;
+  --fu-page: #fafafa;
+  --fu-line: #e2e4e5;
+  --fu-accent: #328ff9;
+  --fu-accent-soft: #eaf3ff;
+  --fu-accent-text: #1d6fd0;
+  --fu-accent-grad: linear-gradient(180deg, #4a9dfa 0%, #328ff9 100%);
+  /* Botão primário e aba ativa: azul do clube, 4,96:1 com texto branco (AA), igual nos dois temas. */
+  --fu-primary: #1d6fd0;
+  --fu-primary-hover: #185fb3;
+  /* Ponte: componentes EaseUI usam o azul do clube em vez do rosa da biblioteca. */
+  --ui-accent: var(--fu-accent);
+}
+[data-theme="dark"] [data-system="loopo"] {
+  --fu-page: #101010;
+  --fu-accent: #328ff9;
+  --fu-accent-soft: #14263d;
+  --fu-accent-text: #8cc0fc;
+  --fu-accent-grad: linear-gradient(180deg, #4a9dfa 0%, #2f84e8 100%);
+  --fu-primary: #1d6fd0;
+  --fu-primary-hover: #185fb3;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,778 @@
+{
+  "activePlayer": {
+    "abilities": {
+      "E": {
+        "abilityLevel": 3,
+        "displayName": "Supercharge",
+        "id": "KaisaE",
+        "rawDescription": "GeneratedTip_Spell_KaisaE_Description",
+        "rawDisplayName": "GeneratedTip_Spell_KaisaE_DisplayName"
+      },
+      "Passive": {
+        "displayName": "Second Skin",
+        "id": "KaisaPassive",
+        "rawDescription": "GeneratedTip_Passive_KaisaPassive_Description",
+        "rawDisplayName": "GeneratedTip_Passive_KaisaPassive_DisplayName"
+      },
+      "Q": {
+        "abilityLevel": 5,
+        "displayName": "Icathian Rain",
+        "id": "KaisaQ",
+        "rawDescription": "GeneratedTip_Spell_KaisaQ_Description",
+        "rawDisplayName": "GeneratedTip_Spell_KaisaQ_DisplayName"
+      },
+      "R": {
+        "abilityLevel": 1,
+        "displayName": "Killer Instinct",
+        "id": "KaisaR",
+        "rawDescription": "GeneratedTip_Spell_KaisaR_Description",
+        "rawDisplayName": "GeneratedTip_Spell_KaisaR_DisplayName"
+      },
+      "W": {
+        "abilityLevel": 1,
+        "displayName": "Void Seeker",
+        "id": "KaisaW",
+        "rawDescription": "GeneratedTip_Spell_KaisaW_Description",
+        "rawDisplayName": "GeneratedTip_Spell_KaisaW_DisplayName"
+      }
+    },
+    "championStats": {
+      "abilityHaste": 0,
+      "abilityPower": 30,
+      "aoeSizePercentage": 0,
+      "armor": 57.507999420166016,
+      "armorPenetrationFlat": 0,
+      "armorPenetrationPercent": 1,
+      "attackDamage": 109.1240005493164,
+      "attackRange": 525,
+      "attackSpeed": 1.3263521194458008,
+      "bonusArmorPenetrationPercent": 1,
+      "bonusMagicPenetrationPercent": 1,
+      "critChance": 0,
+      "critDamage": 200,
+      "currentHealth": 1237.752685546875,
+      "healShieldPower": 0,
+      "healthRegenRate": 1.651400089263916,
+      "lifeSteal": 0,
+      "magicLethality": 0,
+      "magicPenetrationFlat": 0,
+      "magicPenetrationPercent": 1,
+      "magicResist": 41.513999938964844,
+      "maxHealth": 1650.656494140625,
+      "moveSpeed": 380,
+      "omnivamp": 0,
+      "physicalLethality": 0,
+      "physicalVamp": 0,
+      "resourceMax": 654.5999755859375,
+      "resourceRegenRate": 4.025645732879639,
+      "resourceType": "MANA",
+      "resourceValue": 70.72706604003906,
+      "spellVamp": 0,
+      "tenacity": 5
+    },
+    "currentGold": 3350.169921875,
+    "fullRunes": {},
+    "level": 10,
+    "riotId": "Fulano#BR1",
+    "riotIdGameName": "Fulano",
+    "riotIdTagLine": "BR1",
+    "summonerName": "Fulano#BR1",
+    "teamRelativeColors": false
+  },
+  "allPlayers": [
+    {
+      "championName": "Kai'Sa",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Guinsoo's Rageblade",
+          "itemID": 3124,
+          "price": 1025,
+          "rawDescription": "GeneratedTip_Item_3124_Description",
+          "rawDisplayName": "Item_3124_Name",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Berserker's Greaves",
+          "itemID": 3006,
+          "price": 300,
+          "rawDescription": "GeneratedTip_Item_3006_Description",
+          "rawDisplayName": "Item_3006_Name",
+          "slot": 1
+        },
+        {
+          "canUse": true,
+          "consumable": true,
+          "count": 2,
+          "displayName": "Poro-Snax",
+          "itemID": 220013,
+          "price": 0,
+          "rawDescription": "GeneratedTip_Item_220013_Description",
+          "rawDisplayName": "Item_2052_Name",
+          "slot": 6
+        }
+      ],
+      "level": 10,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Kaisa",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Fulano#BR1",
+      "riotIdGameName": "Fulano",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 0,
+        "creepScore": 30,
+        "deaths": 2,
+        "kills": 0,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "iG Kai'Sa",
+      "summonerName": "Fulano#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Ahri",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3101",
+          "itemID": 3101,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3201",
+          "itemID": 3201,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 9,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Ahri",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Ciclano#BR1",
+      "riotIdGameName": "Ciclano",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 2,
+        "creepScore": 21,
+        "deaths": 9,
+        "kills": 1,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Ciclano#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Garen",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3102",
+          "itemID": 3102,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3202",
+          "itemID": 3202,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 10,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Garen",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Beltrano#BR1",
+      "riotIdGameName": "Beltrano",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 4,
+        "creepScore": 22,
+        "deaths": 8,
+        "kills": 2,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Beltrano#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Lux",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3103",
+          "itemID": 3103,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3203",
+          "itemID": 3203,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 11,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Lux",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Zeca#BR1",
+      "riotIdGameName": "Zeca",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 6,
+        "creepScore": 23,
+        "deaths": 7,
+        "kills": 3,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Zeca#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Darius",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3104",
+          "itemID": 3104,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3204",
+          "itemID": 3204,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 12,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Darius",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Tonho#BR1",
+      "riotIdGameName": "Tonho",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 8,
+        "creepScore": 24,
+        "deaths": 6,
+        "kills": 4,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Tonho#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Jinx",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3105",
+          "itemID": 3105,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3205",
+          "itemID": 3205,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 8,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Jinx",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Juca#BR1",
+      "riotIdGameName": "Juca",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 10,
+        "creepScore": 25,
+        "deaths": 5,
+        "kills": 5,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Juca#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Thresh",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3106",
+          "itemID": 3106,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3206",
+          "itemID": 3206,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 9,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Thresh",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Lalo#BR1",
+      "riotIdGameName": "Lalo",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 12,
+        "creepScore": 26,
+        "deaths": 4,
+        "kills": 6,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Lalo#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Yasuo",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3107",
+          "itemID": 3107,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3207",
+          "itemID": 3207,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 10,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Yasuo",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Mito#BR1",
+      "riotIdGameName": "Mito",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 14,
+        "creepScore": 27,
+        "deaths": 3,
+        "kills": 7,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Mito#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Sona",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3108",
+          "itemID": 3108,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3208",
+          "itemID": 3208,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 11,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Sona",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Nando#BR1",
+      "riotIdGameName": "Nando",
+      "riotIdTagLine": "BR1",
+      "runes": null,
+      "scores": {
+        "assists": 16,
+        "creepScore": 28,
+        "deaths": 2,
+        "kills": 8,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Nando#BR1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Malphite",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3109",
+          "itemID": 3109,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 0
+        },
+        {
+          "canUse": false,
+          "consumable": false,
+          "count": 1,
+          "displayName": "Item 3209",
+          "itemID": 3209,
+          "price": 1000,
+          "rawDescription": "x",
+          "rawDisplayName": "x",
+          "slot": 3
+        }
+      ],
+      "level": 12,
+      "position": "NONE",
+      "rawChampionName": "game_character_displayname_Malphite",
+      "rawSkinName": "game_character_skin_displayname_Kaisa_16",
+      "respawnTimer": 0,
+      "riotId": "Olga#br1",
+      "riotIdGameName": "Olga",
+      "riotIdTagLine": "br1",
+      "runes": null,
+      "scores": {
+        "assists": 18,
+        "creepScore": 29,
+        "deaths": 1,
+        "kills": 9,
+        "wardScore": 0
+      },
+      "skinID": 16,
+      "skinName": "",
+      "summonerName": "Olga#br1",
+      "summonerSpells": {
+        "summonerSpellOne": {
+          "displayName": "Flash",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerFlash_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerFlash_DisplayName"
+        },
+        "summonerSpellTwo": {
+          "displayName": "Mark",
+          "rawDescription": "GeneratedTip_SummonerSpell_SummonerSnowball_Description",
+          "rawDisplayName": "GeneratedTip_SummonerSpell_SummonerSnowball_DisplayName"
+        }
+      },
+      "team": "CHAOS"
+    }
+  ],
+  "events": {
+    "Events": [
+      {
+        "EventID": 0,
+        "EventName": "GameStart",
+        "EventTime": 0.02906540036201477
+      },
+      {
+        "EventID": 1,
+        "EventName": "MinionsSpawning",
+        "EventTime": 50.02810287475586
+      },
+      {
+        "Assisters": [],
+        "EventID": 2,
+        "EventName": "ChampionKill",
+        "EventTime": 53.021480560302734,
+        "KillerName": "Turret_TChaos_L1_P3_671196429_0_1073741854",
+        "VictimName": "Fulano"
+      },
+      {
+        "Assisters": [],
+        "EventID": 3,
+        "EventName": "ChampionKill",
+        "EventTime": 264.69647216796875,
+        "KillerName": "Minion_T200L1S08N0047",
+        "VictimName": "Fulano"
+      },
+      {
+        "Assisters": [],
+        "EventID": 4,
+        "EventName": "TurretKilled",
+        "EventTime": 334.81292724609375,
+        "KillerName": "Minion_T200L1S10N0062",
+        "TurretKilled": "Turret_TOrder_L1_P3_2250400266_0_1073741850"
+      },
+      {
+        "EventID": 5,
+        "EventName": "FirstBrick",
+        "EventTime": 334.81292724609375,
+        "KillerName": "Minion_T200L1S10N0062"
+      },
+      {
+        "Assisters": [],
+        "EventID": 6,
+        "EventName": "TurretKilled",
+        "EventTime": 385.41473388671875,
+        "KillerName": "Minion_T100L1S12N0072",
+        "TurretKilled": "Turret_TChaos_L1_P3_671196429_0_1073741854"
+      },
+      {
+        "Assisters": [],
+        "EventID": 7,
+        "EventName": "TurretKilled",
+        "EventTime": 484.39495849609375,
+        "KillerName": "Fulano",
+        "TurretKilled": "Turret_TChaos_L1_P2_620863572_0_1073741846"
+      },
+      {
+        "EventID": 8,
+        "EventName": "GameEnd",
+        "EventTime": 491.27667236328125,
+        "Result": "Lose"
+      }
+    ]
+  },
+  "gameData": {
+    "gameMode": "KIWI",
+    "gameTime": 492.7560729980469,
+    "mapName": "Map12",
+    "mapNumber": 12,
+    "mapTerrain": "Default"
+  }
+}

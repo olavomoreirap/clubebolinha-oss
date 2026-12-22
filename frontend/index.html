@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fafafa" />
+    <title>Clube do Bolinha</title>
+    <meta name="description" content="Sorteio de times 5v5 de ARAM Mayhem, placar da Série enviado pelo Programinha no Windows, noites de Arena e Ranking com Prêmios do mês e Bode expiatório.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Clube do Bolinha: personalizadas de LoL da turma do Discord">
+    <meta property="og:description" content="Sorteio de times 5v5 de ARAM Mayhem, placar da Série enviado pelo Programinha no Windows, noites de Arena e Ranking com Prêmios do mês e Bode expiatório.">
+    <meta property="og:image" content="http://localhost:5173/landing/share.jpg">
+    <meta property="og:url" content="http://localhost:5173/">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Em "/", a Vercel entrega a landing a quem não tem o cookie cb_on. Aqui o cookie segue o token. -->
+    <script>
+      try {
+        var on = document.cookie.indexOf('cb_on=1') >= 0
+        var token = !!localStorage.getItem('cb.token')
+        if (token && !on) document.cookie = 'cb_on=1; path=/; SameSite=Lax; max-age=31536000'
+        if (!token && on) {
+          document.cookie = 'cb_on=1; path=/; SameSite=Lax; max-age=0'
+          if (location.pathname === '/') location.reload()
+        }
+      } catch (e) {}
+    </script>
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'dark') t = 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

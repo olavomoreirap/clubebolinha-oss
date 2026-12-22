@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR" data-type="software" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<script>
+// Quem já estava logado antes do cookie cb_on: cria o cookie e recarrega "/", que passa a abrir o app.
+try {
+  if (location.pathname === '/' && localStorage.getItem('cb.token')) {
+    document.cookie = 'cb_on=1; path=/; SameSite=Lax; max-age=31536000'
+    if (document.cookie.indexOf('cb_on=1') >= 0) location.reload()
+  }
+} catch (e) {}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clube do Bolinha: personalizadas de LoL da turma do Discord</title>
+<meta name="description" content="Sorteio de times 5v5 de ARAM Mayhem, placar da Série enviado pelo Programinha no Windows, noites de Arena e Ranking com Prêmios do mês e Bode expiatório.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clube do Bolinha: personalizadas de LoL da turma do Discord">
+<meta property="og:description" content="Sorteio de times 5v5 de ARAM Mayhem, placar da Série enviado pelo Programinha no Windows, noites de Arena e Ranking com Prêmios do mês e Bode expiatório.">
+<meta property="og:image" content="http://localhost:5173/landing/share.jpg">
+<meta property="og:url" content="http://localhost:5173/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fafafa">
+<link rel="canonical" href="http://localhost:5173/">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preload" href="/landing/marca/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/landing/assets/system.css">
+<link rel="stylesheet" href="/landing/assets/ui/cards.css">
+<link rel="stylesheet" href="/landing/assets/motion/motion.css">
+<link rel="stylesheet" href="/landing/assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="/landing/assets/layout/layout.css">
+<link rel="stylesheet" href="/landing/assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #fafafa; --p-surface: #ffffff; --p-ink: #171717; --p-muted: #6b6b6b;
+  --p-accent: #1d6fd0; --p-accent-ink: #fafafa; --p-action: #1d6fd0; --p-action-ink: #fafafa;
+  --p-inv-bg: #171717; --p-inv-surface: #242424; --p-inv-ink: #fafafa; --p-inv-muted: #9b9b9b;
+  --p-inv-accent: #1d6fd0; --p-inv-accent-ink: #fafafa; --p-inv-action: #1d6fd0; --p-inv-action-ink: #fafafa;
+  --font-display: "Geist", system-ui, sans-serif;
+  --font-text: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.045em;
+}
+</style>
+<link rel="stylesheet" href="/landing/assets/ui/base.css">
+<link rel="stylesheet" href="/landing/clube.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="/landing/assets/backgrounds/backgrounds.js"></script>
+</head>
+<body>
+<!-- Jogadores, placares e prêmios são inventados. -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top"><img src="/logo.svg" width="96" height="96" alt="">Clube do Bolinha</a>
+    <nav class="nav__links" aria-label="Seções">
+      <div class="nav__item"><a class="nav__link" href="#series">Séries</a></div>
+      <div class="nav__item"><a class="nav__link" href="#programinha">Programinha</a></div>
+      <div class="nav__item"><a class="nav__link" href="#arena">Arena</a></div>
+      <div class="nav__item"><a class="nav__link" href="#ranking">Ranking</a></div>
+      <div class="nav__item"><a class="nav__link" href="#duvidas">Dúvidas</a></div>
+    </nav>
+    <div class="nav__actions"><a class="btn btn--primary" href="/login">Entrar<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--product" id="conteudo" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text hero__in">
+        <div class="hero__head">
+          <div>
+            <h1 id="hero-h">Personalizadas <span class="junto">de LoL</span> sem panela</h1>
+            <p class="hero__lead">O site da turma do Discord: dez nomes entram, um 5v5 sai no sorteio e a série rola até alguém ganhar. O&nbsp;ranking do mês entrega o pé-frio.</p>
+          </div>
+          <div class="btn-row"><a class="btn btn--primary" href="/login">Entrar<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        </div>
+        <div class="hero__stage" data-visual>
+          <div class="ui ui-clube cb-app" role="img" aria-label="Exemplo da tela Nova série, com jogadores inventados. Time A: Coxinha, Paçoca, Jiló, Torresmo, Quindim. Time B: Acarajé, Pamonha, Cuscuz, Rapadura, Mandioca.">
+            <div class="cb-side">
+              <p class="cb-brand"><img src="/logo.svg" width="96" height="96" alt="">Clube do Bolinha</p>
+              <ul class="cb-menu">
+                <li><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.75 10.25 12 3.75l8.25 6.5v8q0 2-2 2H5.75q-2 0-2-2Z"/><path d="M9.75 20.25v-4.5q0-2 2.25-2t2.25 2v4.5"/></svg>Início</li>
+                <li class="is-on"><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.75 20.25 8 12 12.25 3.75 8Z"/><path d="M3.75 12 12 16.25 20.25 12"/><path d="M3.75 16 12 20.25 20.25 16"/></svg>Séries</li>
+                <li><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.25 11V6.75q0-2-2-2H5.75q-2 0-2 2v11.5q0 2 2 2H12"/><path d="M3.75 9.75h16.5"/><path d="M8 2.75v3.5"/><path d="M16 2.75v3.5"/><path d="m15.75 18.25 1.5 1.5 3.25-3.25"/></svg>Arena</li>
+                <li><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.75" y="13.25" width="3.5" height="7" rx="1.75"/><rect x="10.25" y="8.75" width="3.5" height="11.5" rx="1.75"/><rect x="15.75" y="3.75" width="3.5" height="16.5" rx="1.75"/></svg>Ranking</li>
+                <li><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20.25q0-6 7.25-6t7.25 6Z"/></svg>Perfil</li>
+              </ul>
+              <p class="cb-me"><span class="cb-avatar" style="--i:1"></span><span>Paçoca</span><span>Sair</span></p>
+            </div>
+            <div class="cb-main">
+              <div class="cb-bar">
+                <span class="cb-round cb-round--menu"><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r=".75"/><circle cx="12" cy="12" r=".75"/><circle cx="18" cy="12" r=".75"/></svg></span>
+                <p class="cb-bar__title">Nova série</p>
+                <span class="cb-badge"><span>Exemplo<span class="cb-extra">: jogadores inventados</span></span></span>
+                <span class="cb-round"><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></span>
+              </div>
+              <div class="cb-page">
+                <div class="cb-card cb-draw" data-sorteio>
+                  <div class="cb-head"><p class="cb-title">Times sorteados</p><p class="cb-meta">Série #27 · MD5</p></div>
+                  <div class="cb-teams">
+                <div class="cb-team" data-time>
+                  <p class="cb-team__name">Time A</p>
+                  <ul>
+                    <li><span class="cb-avatar" style="--i:0"></span><span data-nome>Coxinha</span><span class="cb-id">Coxinha#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:1"></span><span data-nome>Paçoca</span><span class="cb-id">Paçoca#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:2"></span><span data-nome>Jiló</span><span class="cb-id">Jiló#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:3"></span><span data-nome>Torresmo</span><span class="cb-id">Torresmo#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:4"></span><span data-nome>Quindim</span><span class="cb-id">Quindim#EXEMPLO</span></li>
+                  </ul>
+                </div>
+                <div class="cb-team" data-time>
+                  <p class="cb-team__name">Time B</p>
+                  <ul>
+                    <li><span class="cb-avatar" style="--i:5"></span><span data-nome>Acarajé</span><span class="cb-id">Acarajé#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:6"></span><span data-nome>Pamonha</span><span class="cb-id">Pamonha#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:7"></span><span data-nome>Cuscuz</span><span class="cb-id">Cuscuz#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:8"></span><span data-nome>Rapadura</span><span class="cb-id">Rapadura#EXEMPLO</span></li>
+                    <li><span class="cb-avatar" style="--i:9"></span><span data-nome>Mandioca</span><span class="cb-id">Mandioca#EXEMPLO</span></li>
+                  </ul>
+                </div>
+                  </div>
+                  <div class="cb-foot"><span class="cb-btn cb-btn--primary">Abrir série</span><p class="cb-note">Os times ficam fixos até a série acabar.</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <script src="/landing/sorteio.js"></script>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="series" aria-labelledby="series-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="series-h">Séries MD5 encerram a discussão</h2>
+        <p>ARAM Mayhem em MD1, MD3 ou MD5, com os mesmos times até o&nbsp;fim. Reclamar, só na próxima série.</p>
+      </div>
+      <div class="ui ui-clube serie" data-visual>
+        <div class="cb-card cb-score">
+          <div class="cb-head">
+            <p class="cb-title cb-title--md">Série #27 · MD5 <span class="cb-badge cb-badge--accent"><i class="cb-dot"></i>Aberta</span><span class="cb-badge">Exemplo</span></p>
+            <p class="cb-note">Vence quem chegar a 3 · criada por Paçoca</p>
+          </div>
+          <div class="cb-versus">
+                <div class="cb-box"><p>Time A</p><div class="cb-champs"><img class="cb-champ" src="/landing/img/campeao/jinx.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/leona.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/teemo.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/veigar.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/sona.svg" width="112" height="112" alt="" loading="lazy" decoding="async"></div></div>
+            <p class="cb-result"><span>2</span><i>–</i><span>1</span></p>
+                <div class="cb-box"><p>Time B</p><div class="cb-champs"><img class="cb-champ" src="/landing/img/campeao/yasuo.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/blitzcrank.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/amumu.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/ziggs.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><img class="cb-champ" src="/landing/img/campeao/maokai.svg" width="112" height="112" alt="" loading="lazy" decoding="async"></div></div>
+          </div>
+          <div class="cb-strip"><span class="a"></span><span class="b"></span><span class="a"></span><span></span><span></span></div>
+          <p class="cb-note">Jogos da série: Time A, Time B, Time A, faltam 2</p>
+        </div>
+        <div class="cb-card cb-game">
+          <p class="cb-meta"><b>Jogo 3</b> · 19 min · enviado pelo programinha</p>
+          <div class="cb-sides">
+              <div>
+                <div class="cb-side-head"><p>Time A</p><span class="cb-badge cb-badge--win"><i class="cb-dot"></i>Vitória</span></div>
+                <div class="cb-tablewrap">
+                  <table class="cb-table">
+                    <thead><tr><th scope="col">Jogador</th><th scope="col" class="it">Itens</th><th scope="col" class="n">K/D/A</th><th scope="col" class="n cs">CS · Nv</th></tr></thead>
+                    <tbody>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/jinx.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Coxinha<small>Jinx</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:0"></i><i class="cb-item" style="--i:1"></i><i class="cb-item" style="--i:2"></i><i class="cb-item" style="--i:3"></i><i class="cb-item" style="--i:4"></i><i class="cb-item" style="--i:5"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">12/6/21</td><td class="n mute cs">97 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/leona.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Paçoca<small>Leona</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:8"></i><i class="cb-item" style="--i:9"></i><i class="cb-item" style="--i:10"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td class="n">8/7/25</td><td class="n mute cs">31 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/teemo.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Jiló<small>Teemo</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:11"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:13"></i><i class="cb-item" style="--i:14"></i><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:16"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">5/9/30</td><td class="n mute cs">64 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/veigar.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Torresmo<small>Veigar</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:17"></i><i class="cb-item" style="--i:18"></i><i class="cb-item" style="--i:19"></i><i class="cb-item" style="--i:16"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">15/5/14</td><td class="n mute cs">88 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/sona.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Quindim<small>Sona</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:20"></i><i class="cb-item" style="--i:21"></i><i class="cb-item" style="--i:22"></i><i class="cb-item" style="--i:23"></i><i class="cb-item" style="--i:24"></i><i class="cb-item" style="--i:25"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">4/6/33</td><td class="n mute cs">22 · 18</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <div class="cb-side-head"><p>Time B</p><span class="cb-badge cb-badge--loss"><i class="cb-dot"></i>Derrota</span></div>
+                <div class="cb-tablewrap">
+                  <table class="cb-table">
+                    <thead><tr><th scope="col">Jogador</th><th scope="col" class="it">Itens</th><th scope="col" class="n">K/D/A</th><th scope="col" class="n cs">CS · Nv</th></tr></thead>
+                    <tbody>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/yasuo.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Acarajé<small>Yasuo</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:0"></i><i class="cb-item" style="--i:1"></i><i class="cb-item" style="--i:26"></i><i class="cb-item" style="--i:27"></i><i class="cb-item" style="--i:28"></i><i class="cb-item" style="--i:5"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">9/10/15</td><td class="n mute cs">81 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/blitzcrank.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Pamonha<small>Blitzcrank</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:8"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:29"></i><i class="cb-item" style="--i:30"></i><i class="cb-item" style="--i:31"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td class="n">7/8/18</td><td class="n mute cs">35 · 17</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/amumu.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Cuscuz<small>Amumu</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:11"></i><i class="cb-item" style="--i:32"></i><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:33"></i><i class="cb-item" style="--i:18"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td class="n">3/11/20</td><td class="n mute cs">42 · 17</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/ziggs.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Rapadura<small>Ziggs</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:17"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:19"></i><i class="cb-item" style="--i:16"></i><i class="cb-item" style="--i:34"></i><i class="cb-item" style="--i:38"></i></span></td><td class="n">11/7/12</td><td class="n mute cs">92 · 18</td></tr>
+                      <tr><td><span class="cb-who"><img class="cb-champ" src="/landing/img/campeao/maokai.svg" width="112" height="112" alt="" loading="lazy" decoding="async"><span>Mandioca<small>Maokai</small></span></span></td><td class="it"><span class="cb-items"><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:32"></i><i class="cb-item" style="--i:35"></i><i class="cb-item" style="--i:36"></i><i class="cb-item" style="--i:31"></i><i class="cb-item" style="--i:37"></i><i class="cb-item cb-item--none"></i></span></td><td class="n">3/8/19</td><td class="n mute cs">48 · 17</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="programinha" aria-labelledby="programinha-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="programinha-h">O programinha dedo-duro</h2>
+        <p>Acabou a partida, o placar já está no site. Ninguém precisa digitar a própria vergonha.</p>
+      </div>
+      <div class="grid fontes">
+        <article class="card span-5">
+          <h3>No Mayhem, ele manda o placar</h3>
+          <p>Fica do lado do relógio do Windows, acompanha a partida e envia o resultado sozinho. Sem internet, tenta de novo a cada minuto.</p>
+          <div class="ui ui-clube pc" role="img" aria-label="Canto da área de trabalho do Windows com o aviso do programinha: placar enviado.">
+            <img class="pc__logo" src="/logo.svg" width="96" height="96" alt="" loading="lazy" decoding="async">
+            <div class="pc__toast">
+              <p class="pc__app"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="#2e8b57"/></svg><span>ClubeBolinhaPrograminha</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 2 8 8M10 2l-8 8" stroke="currentColor" fill="none"/></svg></p>
+              <p class="pc__body"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f6cbd"/><path d="M16 14.5v8.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="9.8" r="1.7" fill="#fff"/></svg><span><strong>Clube do Bolinha</strong>Placar enviado</span></p>
+            </div>
+            <div class="pc__tray">
+              <svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+              <span class="pc__dot"></span>
+              <svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5a14 14 0 0 1 19 0M5.8 13a9 9 0 0 1 12.4 0M9 16.4a4.5 4.5 0 0 1 6 0M12 19.5h.01"/></svg>
+              <svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+              <span>22:31<br>12/12/2026</span>
+            </div>
+          </div>
+        </article>
+        <article class="card span-7">
+          <h3>Na Arena, quem conta é a Riot</h3>
+          <p>É só apertar Buscar partidas: a API da Riot traz a colocação de cada um, com build e K/D/A. Quem discordar que reclame com eles.</p>
+          <div class="ui ui-clube riot">
+            <div class="cb-card">
+              <div class="riot__busca">
+                <span class="cb-btn cb-btn--primary">Buscar partidas</span>
+                <p class="cb-note">última busca na Riot 05/12/2026, 22:09</p>
+                <span class="cb-badge">Exemplo</span>
+              </div>
+              <div class="cb-head">
+                <p class="cb-title cb-title--sm">Partida da rodada 2</p>
+                <p class="cb-note">05/12/2026, 21:44 · 17 min</p>
+              </div>
+              <div class="cb-tablewrap">
+                <table class="cb-table" role="table">
+                  <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">#</th><th role="columnheader" scope="col">Jogador</th><th role="columnheader" scope="col" class="it">Build</th><th role="columnheader" scope="col" class="n">K/D/A</th></tr></thead>
+                  <tbody role="rowgroup">
+                    <tr role="row"><td role="cell" class="cb-place">1º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:3;--y:2"></span><span>Canjica<small>Sett · time 3</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:26"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:9"></i><i class="cb-item" style="--i:31"></i><i class="cb-item" style="--i:36"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">14/4/17</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">1º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:2;--y:2"></span><span>Paçoca<small>Braum · time 3</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:8"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:29"></i><i class="cb-item" style="--i:30"></i><i class="cb-item" style="--i:31"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">3/5/28</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">1º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:0;--y:1"></span><span>Brigadeiro<small>Jhin · time 3</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:0"></i><i class="cb-item" style="--i:1"></i><i class="cb-item" style="--i:3"></i><i class="cb-item" style="--i:4"></i><i class="cb-item" style="--i:5"></i><i class="cb-item" style="--i:28"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">16/4/13</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">2º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:1;--y:0"></span><span>Moqueca<small>Brand · time 1</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:11"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:33"></i><i class="cb-item" style="--i:18"></i><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:16"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">15/6/12</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">2º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:0;--y:2"></span><span>Quindim<small>Annie · time 1</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:17"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:18"></i><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:19"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">9/7/15</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">2º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:2;--y:0"></span><span>Curau<small>Nautilus · time 1</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:8"></i><i class="cb-item" style="--i:9"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">4/8/22</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">3º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:2;--y:1"></span><span>Vatapá<small>Zed · time 4</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:26"></i><i class="cb-item" style="--i:1"></i><i class="cb-item" style="--i:4"></i><i class="cb-item" style="--i:0"></i><i class="cb-item" style="--i:5"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">10/10/2</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">3º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:3;--y:0"></span><span>Cocada<small>Thresh · time 4</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:8"></i><i class="cb-item" style="--i:7"></i><i class="cb-item" style="--i:29"></i><i class="cb-item" style="--i:30"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">2/11/9</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">4º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:1;--y:2"></span><span>Jiló<small>Singed · time 2</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:33"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:11"></i><i class="cb-item" style="--i:6"></i><i class="cb-item" style="--i:36"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">4/11/7</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">4º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:1;--y:1"></span><span>Torresmo<small>Katarina · time 2</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:14"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:18"></i><i class="cb-item" style="--i:15"></i><i class="cb-item" style="--i:16"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">8/12/5</td></tr>
+                    <tr role="row"><td role="cell" class="cb-place">4º</td><td role="cell"><span class="cb-who"><span class="cb-champ" style="--x:3;--y:1"></span><span>Pamonha<small>Ahri · time 2</small></span></span></td><td role="cell" class="it"><span class="cb-items"><i class="cb-item" style="--i:17"></i><i class="cb-item" style="--i:12"></i><i class="cb-item" style="--i:19"></i><i class="cb-item" style="--i:18"></i><i class="cb-item" style="--i:15"></i><i class="cb-item cb-item--none"></i><i class="cb-item cb-item--none"></i></span></td><td role="cell" class="n">5/12/6</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="arena" aria-labelledby="arena-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="arena-h">Arena com time novo toda rodada</h2>
+        <p>De 4 a 16 jogadores, em times de 2&nbsp;ou&nbsp;3. Numa&nbsp;noite&nbsp;só, dá tempo de brigar com todo mundo.</p>
+      </div>
+      <div class="grid noite">
+        <div class="noite__col ui ui-clube" data-visual>
+          <div class="cb-card noite__topo">
+            <p class="cb-title">Noite de Arena #8 <span class="cb-badge cb-badge--accent"><i class="cb-dot"></i>Aberta</span><span class="cb-badge">Exemplo</span></p>
+            <p class="cb-note">Criada por Canjica em 05/12/2026, 20:48 · última busca na Riot 05/12/2026, 22:09</p>
+            <div class="cb-btns"><span class="cb-btn cb-btn--primary">Buscar partidas</span><span class="cb-btn">Pular rodada</span></div>
+          </div>
+          <div class="cb-card lista">
+          <div class="cb-head"><p class="cb-title">Lista da noite</p><span class="cb-badge">11 de 4 a 16</span></div>
+          <p class="cb-note">Quem entra ou sai da lista vale a partir do próximo sorteio.</p>
+          <ul class="cb-chips">
+            <li><span class="cb-avatar" style="--i:1"></span>Paçoca<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:10"></span>Canjica<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:11"></span>Moqueca<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:12"></span>Brigadeiro<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:13"></span>Cocada<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:14"></span>Curau<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:15"></span>Vatapá<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:4"></span>Quindim<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:3"></span>Torresmo<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:2"></span>Jiló<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+            <li><span class="cb-avatar" style="--i:6"></span>Pamonha<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></li>
+          </ul>
+          <div class="cb-addline"><span class="cb-select">Adicionar jogador…<svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span><span class="cb-btn">Adicionar</span></div>
+          </div>
+        </div>
+        <div class="noite__col ui ui-clube" data-visual>
+          <div class="cb-card">
+            <div class="cb-head"><p class="cb-title">Rodada 3 <span class="cb-badge cb-badge--wait"><i class="cb-dot"></i>Aguardando partida</span></p><p class="cb-note">sorteada 05/12/2026, 22:14</p></div>
+            <div class="cb-round-teams">
+                <div class="cb-round-team">
+                  <p>Time 1 · 3<span class="cb-group"><span class="cb-avatar" style="--i:10"></span><span class="cb-avatar" style="--i:2"></span><span class="cb-avatar" style="--i:13"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:10"></span>Canjica</li><li><span class="cb-avatar" style="--i:2"></span>Jiló</li><li><span class="cb-avatar" style="--i:13"></span>Cocada</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 2 · 3<span class="cb-group"><span class="cb-avatar" style="--i:1"></span><span class="cb-avatar" style="--i:11"></span><span class="cb-avatar" style="--i:15"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:1"></span>Paçoca</li><li><span class="cb-avatar" style="--i:11"></span>Moqueca</li><li><span class="cb-avatar" style="--i:15"></span>Vatapá</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 3 · 3<span class="cb-group"><span class="cb-avatar" style="--i:12"></span><span class="cb-avatar" style="--i:3"></span><span class="cb-avatar" style="--i:4"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:12"></span>Brigadeiro</li><li><span class="cb-avatar" style="--i:3"></span>Torresmo</li><li><span class="cb-avatar" style="--i:4"></span>Quindim</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 4 · 2<span class="cb-group"><span class="cb-avatar" style="--i:14"></span><span class="cb-avatar" style="--i:6"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:14"></span>Curau</li><li><span class="cb-avatar" style="--i:6"></span>Pamonha</li></ul>
+                </div>
+            </div>
+            <p class="cb-note">Quando a partida acabar, use “Buscar partidas” para importar o resultado.</p>
+          </div>
+          <div class="cb-card">
+            <div class="cb-head"><p class="cb-title">Rodada 2 <span class="cb-badge cb-badge--win"><i class="cb-dot"></i>Jogada</span></p><p class="cb-note">sorteada 05/12/2026, 21:41</p></div>
+            <div class="cb-round-teams">
+                <div class="cb-round-team">
+                  <p>Time 1 · 3<span class="cb-mini"><span class="cb-champ" style="--x:1;--y:0"></span><span class="cb-champ" style="--x:0;--y:2"></span><span class="cb-champ" style="--x:2;--y:0"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:11"></span>Moqueca</li><li><span class="cb-avatar" style="--i:4"></span>Quindim</li><li><span class="cb-avatar" style="--i:14"></span>Curau</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 2 · 3<span class="cb-mini"><span class="cb-champ" style="--x:1;--y:2"></span><span class="cb-champ" style="--x:1;--y:1"></span><span class="cb-champ" style="--x:3;--y:1"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:2"></span>Jiló</li><li><span class="cb-avatar" style="--i:3"></span>Torresmo</li><li><span class="cb-avatar" style="--i:6"></span>Pamonha</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 3 · 3<span class="cb-mini"><span class="cb-champ" style="--x:3;--y:2"></span><span class="cb-champ" style="--x:2;--y:2"></span><span class="cb-champ" style="--x:0;--y:1"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:10"></span>Canjica</li><li><span class="cb-avatar" style="--i:1"></span>Paçoca</li><li><span class="cb-avatar" style="--i:12"></span>Brigadeiro</li></ul>
+                </div>
+                <div class="cb-round-team">
+                  <p>Time 4 · 2<span class="cb-mini"><span class="cb-champ" style="--x:2;--y:1"></span><span class="cb-champ" style="--x:3;--y:0"></span></span></p>
+                  <ul><li><span class="cb-avatar" style="--i:15"></span>Vatapá</li><li><span class="cb-avatar" style="--i:13"></span>Cocada</li></ul>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="bode" aria-labelledby="bode-h">
+    <div class="wrap">
+      <div class="grid bode">
+        <div class="span-5 bode__texto">
+          <div class="section-head">
+            <h2 id="bode-h">O bode expiatório da derrota</h2>
+            <p>Acabou a série, abre a votação: 24&nbsp;horas para decidir quem do time perdedor leva a&nbsp;culpa. O voto é secreto. A&nbsp;mágoa,&nbsp;não.</p>
+          </div>
+          <ul class="fatos">
+            <li>Só vota quem jogou.</li>
+            <li>Ninguém vota em si mesmo, por mais que mereça.</li>
+            <li>Se empatar, todos os empatados viram bode.</li>
+            <li>Com menos de 2 votos, a culpa morre solteira.</li>
+          </ul>
+        </div>
+        <div class="span-6 start-7 bode__arte">
+          <svg class="bode__cabra" viewBox="1.24 2.24 21.52 11.82" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><path d="M9 8C8 4.5 5.5 3 3 3.5c1.5.8 3 2.5 3.5 5M15 8c1-3.5 3.5-5 6-4.5-1.5.8-3 2.5-3.5 5"/><path d="M8 9c1-1 2.5-1.5 4-1.5s3 .5 4 1.5l-1.5 7.5a2.5 2.5 0 0 1-5 0L8 9Z"/><path d="M8 10.5 4 12.5l4.7.5M16 10.5l4 2-4.7.5M10.5 12h.01M13.5 12h.01M12 19v2.5"/></svg>
+          <div class="ui ui-clube bode__voto cb-card">
+            <div class="cb-head"><p class="cb-title"><svg class="cb-ico cb-bodinho" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8C8 4.5 5.5 3 3 3.5c1.5.8 3 2.5 3.5 5M15 8c1-3.5 3.5-5 6-4.5-1.5.8-3 2.5-3.5 5"/><path d="M8 9c1-1 2.5-1.5 4-1.5s3 .5 4 1.5l-1.5 7.5a2.5 2.5 0 0 1-5 0L8 9Z"/><path d="M8 10.5 4 12.5l4.7.5M16 10.5l4 2-4.7.5M10.5 12h.01M13.5 12h.01M12 19v2.5"/></svg>Bode expiatório <span class="cb-badge">Exemplo</span></p><p class="cb-note">Série #26 · MD5</p></div>
+            <p class="cb-legend">Quem vai levar a culpa?</p>
+            <ul class="cb-votes">
+              <li><i class="cb-radio"></i><span class="cb-avatar" style="--i:11"></span>Moqueca</li>
+              <li><i class="cb-radio"></i><span class="cb-avatar" style="--i:10"></span>Canjica</li>
+              <li class="is-on"><i class="cb-radio"></i><span class="cb-avatar" style="--i:7"></span>Cuscuz</li>
+              <li><i class="cb-radio"></i><span class="cb-avatar" style="--i:5"></span>Acarajé</li>
+              <li><i class="cb-radio"></i><span class="cb-avatar" style="--i:2"></span>Jiló</li>
+            </ul>
+            <div class="cb-voteline"><span class="cb-btn cb-btn--primary">Votar</span><p class="cb-note">6 de 10 votaram · fecha em 12/12 às 23:08</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2 g2m" id="ranking" aria-labelledby="ranking-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--split">
+          <h2 id="ranking-h">Ranking que ninguém pediu</h2>
+          <p>São 15 prêmios. Dia&nbsp;1º&nbsp;zera, e&nbsp;agora&nbsp;vai.</p>
+        </div>
+        <div class="ui ui-clube" data-visual>
+          <div class="premios__abas">
+            <p>Prêmios do mês <span class="cb-badge">Exemplo</span></p>
+            <div class="cb-tabs" role="tablist" aria-label="Prêmios do mês">
+              <button type="button" role="tab" id="aba-mayhem" aria-controls="premios-mayhem" aria-selected="true">Mayhem <span class="cb-tabs__n">9</span></button>
+              <button type="button" role="tab" id="aba-arena" aria-controls="premios-arena" aria-selected="false">Arena <span class="cb-tabs__n">5</span></button>
+              <button type="button" role="tab" id="aba-series" aria-controls="premios-series" aria-selected="false">Séries <span class="cb-tabs__n">1</span></button>
+            </div>
+          </div>
+          <div class="paineis">
+            <ul class="premios" id="premios-mayhem" role="tabpanel" aria-labelledby="aba-mayhem">
+              <li class="premio"><p>Sacola de pancada</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M9 5h6"/><path d="M8 8a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v10a3 3 0 0 1-3 3h-2a3 3 0 0 1-3-3V8Z"/><path d="M8 12h8"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:11"></span>Moqueca</p><p class="premio__txt"><b>181 mortes</b> <span class="dica">Mais mortes no Mayhem</span></p></li>
+              <li class="premio"><p>Intocável</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:2"></span>Jiló</p><p class="premio__txt"><b>19,50</b><span> · Leona 4/2/35</span> <span class="dica">Maior KDA numa partida</span></p></li>
+              <li class="premio"><p>Maré de azar</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:8"></span>Rapadura</p><p class="premio__txt"><b>5 derrotas seguidas</b> <span class="dica">Maior sequência de derrotas</span></p></li>
+              <li class="premio"><p>Pé-frio</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9.5 4 2.5 2 2.5-2M9.5 20l2.5-2 2.5 2"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:7"></span>Cuscuz</p><p class="premio__txt"><b>25,0%</b><span> · 20 jogos</span> <span class="dica">Pior % de vitória (mínimo&nbsp;5&nbsp;jogos de Mayhem)</span></p></li>
+              <li class="premio"><p>Garçom</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V3.5M10.5 3.5h3"/><path d="M4 16a8 8 0 0 1 16 0"/><path d="M2.5 19h19"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:4"></span>Quindim</p><p class="premio__txt"><b>29,4 assist./jogo</b><span class="det"> · 20 jogos</span> <span class="dica">Maior média de assistências por jogo (mínimo&nbsp;5&nbsp;jogos)</span></p></li>
+              <li class="premio"><p>Carregador de piano</p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14M7 5v7M11 5v7M17 5v7"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:3"></span>Torresmo</p><p class="premio__txt"><b>12 vitórias carregando</b> <span class="dica">Mais vitórias sendo quem mais abateu no time</span></p></li>
+              <li class="premio"><p>Kamikaze</p><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="14" r="6.5"/><path d="m15 9.5 2.5-2.5M17.5 7l1.5-3M19.5 8l2-.5M18 5.5 21 4"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:5"></span>Acarajé</p><p class="premio__txt"><b>9,9 mortes/jogo</b><span class="det"> · 18 jogos</span> <span class="dica">Maior média de mortes por jogo (mínimo&nbsp;5&nbsp;jogos)</span></p></li>
+              <li class="premio"><p>Turista</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7H7l1.5-2h7L17 7h2.5A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-10Z"/><circle cx="12" cy="13" r="3.5"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:9"></span>Mandioca</p><p class="premio__txt"><b>54% de participação</b> <span class="dica">Menor participação nos abates do time (mínimo&nbsp;5&nbsp;jogos)</span></p></li>
+              <li class="premio"><p>Bode expiatório</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8C8 4.5 5.5 3 3 3.5c1.5.8 3 2.5 3.5 5M15 8c1-3.5 3.5-5 6-4.5-1.5.8-3 2.5-3.5 5"/><path d="M8 9c1-1 2.5-1.5 4-1.5s3 .5 4 1.5l-1.5 7.5a2.5 2.5 0 0 1-5 0L8 9Z"/><path d="M8 10.5 4 12.5l4.7.5M16 10.5l4 2-4.7.5M10.5 12h.01M13.5 12h.01M12 19v2.5"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:6"></span>Pamonha</p><p class="premio__txt"><b>3 vezes culpado</b> <span class="dica">Mais vezes escolhido pela galera para levar a culpa em séries de Mayhem</span></p></li>
+            </ul>
+            <ul class="premios" id="premios-arena" role="tabpanel" aria-labelledby="aba-arena" hidden>
+              <li class="premio"><p>Rei da Arena</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 4.5 4L12 5l4.5 6L21 7l-2 11H5L3 7Z"/><path d="M5 21h14"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:10"></span>Canjica</p><p class="premio__txt"><b>7 vezes em 1º</b> <span class="dica">Mais 1º lugares na Arena</span></p></li>
+              <li class="premio"><p>Britadeira</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 4 6 6-3 3-6-6 3-3Z"/><path d="m11 7-1.5-1.5L12 3l1.5 1.5"/><path d="M13.5 11.5 4 21"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:11"></span>Moqueca</p><p class="premio__txt"><b>48.310 de dano</b><span> · Brand</span> <span class="dica">Mais dano numa partida de Arena</span></p></li>
+              <li class="premio"><p>Vice eterno</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 3 6M16 3l-3 6"/><circle cx="12" cy="15" r="5.5"/><path d="M10 14.2c.3-.8 1-1.2 2-1.2s1.8.5 1.8 1.4c0 1.4-3.8 1.9-3.8 3.6h4"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:1"></span>Paçoca</p><p class="premio__txt"><b>6 vezes em 2º</b> <span class="dica">Mais 2º lugares na Arena</span></p></li>
+              <li class="premio"><p>Enfermeira do grupo</p><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:4"></span>Quindim</p><p class="premio__txt"><b>61.204 de cura e escudo</b> <span class="dica">Mais cura e escudo em aliados na Arena</span></p></li>
+              <li class="premio"><p>Bode expiatório</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8C8 4.5 5.5 3 3 3.5c1.5.8 3 2.5 3.5 5M15 8c1-3.5 3.5-5 6-4.5-1.5.8-3 2.5-3.5 5"/><path d="M8 9c1-1 2.5-1.5 4-1.5s3 .5 4 1.5l-1.5 7.5a2.5 2.5 0 0 1-5 0L8 9Z"/><path d="M8 10.5 4 12.5l4.7.5M16 10.5l4 2-4.7.5M10.5 12h.01M13.5 12h.01M12 19v2.5"/></svg><p class="premio__quem"><span class="cb-avatar" style="--i:12"></span>Brigadeiro</p><p class="premio__txt"><b>3 vezes culpado</b> <span class="dica">Mais vezes escolhido pela galera para levar a culpa em partidas de Arena</span></p></li>
+            </ul>
+            <ul class="premios" id="premios-series" role="tabpanel" aria-labelledby="aba-series" hidden>
+              <li class="premio"><p>Freguês</p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3"/><path d="M5 4.5c3-1.5 5 1.5 8 0s4 .5 6 0v8c-2 .5-3-1.5-6 0s-5-1.5-8 0"/></svg><p class="premio__quem"><img class="cb-avatar" src="/landing/img/invocador/cuscuz.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Cuscuz</p><p class="premio__txt"><b>4 séries perdidas</b><span class="det"> · perdeu 4 de 5</span> <span class="dica">Mais séries perdidas (MD3 e MD5, mínimo&nbsp;3&nbsp;séries)</span></p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="group" id="classificacao">
+        <div class="section-head section-head--split">
+          <div class="titulo-exemplo"><h3>Classificação do Mayhem</h3><span class="ui ui-clube"><span class="cb-badge">Exemplo</span></span></div>
+          <p>Ordem por % de vitória. Desculpa não entra na conta.</p>
+        </div>
+        <div class="ui ui-clube tabela" data-visual>
+          <div class="cb-tablewrap">
+            <table class="cb-table">
+              <caption class="sr-only">Classificação do Mayhem no mês, com jogadores inventados</caption>
+              <thead><tr><th scope="col">#</th><th scope="col">Jogador</th><th scope="col" class="n sm">Jogos</th><th scope="col" class="n sm">Vitórias</th><th scope="col" class="n on">% vitória<svg class="cb-ico seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></th><th scope="col" class="n md">Séries ganhas</th><th scope="col" class="n md">Kills</th><th scope="col" class="n md">Mortes</th><th scope="col" class="n md">Assist.</th><th scope="col" class="n">KDA</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td><span class="cb-who"><span class="cb-avatar" style="--i:0"></span>Coxinha</span></td><td class="n sm">24</td><td class="n sm">18</td><td class="n">75,0%</td><td class="n md">7</td><td class="n md">280</td><td class="n md">165</td><td class="n md">449</td><td class="n kda">4,42</td></tr>
+                <tr><td>2</td><td><span class="cb-who"><span class="cb-avatar" style="--i:9"></span>Mandioca</span></td><td class="n sm">18</td><td class="n sm">13</td><td class="n">72,2%</td><td class="n md">5</td><td class="n md">71</td><td class="n md">96</td><td class="n md">301</td><td class="n kda">3,88</td></tr>
+                <tr><td>3</td><td><span class="cb-who"><span class="cb-avatar" style="--i:1"></span>Paçoca</span></td><td class="n sm">23</td><td class="n sm">15</td><td class="n">65,2%</td><td class="n md">4</td><td class="n md">138</td><td class="n md">161</td><td class="n md">577</td><td class="n kda">4,44</td></tr>
+                <tr><td>4</td><td><span class="cb-who"><span class="cb-avatar" style="--i:4"></span>Quindim</span></td><td class="n sm">20</td><td class="n sm">12</td><td class="n">60,0%</td><td class="n md">3</td><td class="n md">61</td><td class="n md">109</td><td class="n md">587</td><td class="n kda">5,94</td></tr>
+                <tr><td>5</td><td><span class="cb-who"><span class="cb-avatar" style="--i:3"></span>Torresmo</span></td><td class="n sm">24</td><td class="n sm">14</td><td class="n">58,3%</td><td class="n md">4</td><td class="n md">295</td><td class="n md">134</td><td class="n md">317</td><td class="n kda">4,57</td></tr>
+                <tr><td>6</td><td><span class="cb-who"><span class="cb-avatar" style="--i:2"></span>Jiló</span></td><td class="n sm">18</td><td class="n sm">9</td><td class="n">50,0%</td><td class="n md">3</td><td class="n md">67</td><td class="n md">128</td><td class="n md">499</td><td class="n kda">4,42</td></tr>
+                <tr><td>7</td><td><span class="cb-who"><span class="cb-avatar" style="--i:6"></span>Pamonha</span></td><td class="n sm">20</td><td class="n sm">9</td><td class="n">45,0%</td><td class="n md">3</td><td class="n md">121</td><td class="n md">133</td><td class="n md">429</td><td class="n kda">4,14</td></tr>
+                <tr><td>8</td><td><span class="cb-who"><span class="cb-avatar" style="--i:10"></span>Canjica</span></td><td class="n sm">17</td><td class="n sm">7</td><td class="n">41,2%</td><td class="n md">4</td><td class="n md">126</td><td class="n md">126</td><td class="n md">336</td><td class="n kda">3,67</td></tr>
+                <tr><td>9</td><td><span class="cb-who"><span class="cb-avatar" style="--i:8"></span>Rapadura</span></td><td class="n sm">17</td><td class="n sm">6</td><td class="n">35,3%</td><td class="n md">2</td><td class="n md">180</td><td class="n md">129</td><td class="n md">200</td><td class="n kda">2,95</td></tr>
+                <tr><td>10</td><td><span class="cb-who"><span class="cb-avatar" style="--i:5"></span>Acarajé</span></td><td class="n sm">18</td><td class="n sm">6</td><td class="n">33,3%</td><td class="n md">2</td><td class="n md">144</td><td class="n md">179</td><td class="n md">281</td><td class="n kda">2,37</td></tr>
+                <tr><td>11</td><td><span class="cb-who"><span class="cb-avatar" style="--i:11"></span>Moqueca</span></td><td class="n sm">21</td><td class="n sm">6</td><td class="n">28,6%</td><td class="n md">2</td><td class="n md">157</td><td class="n md">181</td><td class="n md">357</td><td class="n kda">2,84</td></tr>
+                <tr><td>12</td><td><span class="cb-who"><span class="cb-avatar" style="--i:7"></span>Cuscuz</span></td><td class="n sm">20</td><td class="n sm">5</td><td class="n">25,0%</td><td class="n md">1</td><td class="n md">71</td><td class="n md">170</td><td class="n md">435</td><td class="n kda">2,98</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--faq" id="duvidas" aria-labelledby="duvidas-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="duvidas-h">Dúvidas que lotam o Discord</h2>
+        <p>Já ouvimos todas.</p>
+      </div>
+      <div class="faq">
+        <div class="faq__item"><h3>Time ruim cancela a série?</h3><p>Não. Só quem criou ou o admin cancela.</p><span class="ui ui-clube prova prova--botao" aria-hidden="true">Cancelar série</span></div>
+        <div class="faq__item"><h3>O programinha mexe no meu LoL?</h3><p>Não, só lê o placar. O 2/14 é todo seu.</p><span class="ui ui-clube prova prova--placar" aria-hidden="true"><span class="cb-champ" style="--x:0;--y:0"></span>Yasuo<b>2/14/3</b></span></div>
+        <div class="faq__item"><h3>Cadê o bot do Discord?</h3><p>Não tem. O Discord é para&nbsp;xingar. Times e placar ficam aqui.</p><span class="ui ui-clube prova prova--menu" aria-hidden="true"><svg class="cb-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.75 20.25 8 12 12.25 3.75 8Z"/><path d="M3.75 12 12 16.25 20.25 12"/><path d="M3.75 16 12 20.25 20.25 16"/></svg>Séries</span></div>
+        <div class="faq__item"><h3>Dá para sumir do ranking?</h3><p>Dá, no perfil. Todo mundo vai reparar.</p><span class="ui ui-clube prova prova--caixa" role="img" aria-label="Caixa Aparecer no ranking, desmarcada"><i class="prova__caixa"></i>Aparecer no ranking</span></div>
+        <div class="faq__item"><h3>Quem votou em mim para bode?</h3><p>Ninguém vai te contar. Só aparece quantos votos cada um levou.</p><span class="ui ui-clube prova prova--votos" aria-hidden="true"><span class="cb-avatar" style="--i:7"></span>Cuscuz<svg class="cb-ico cb-bodinho" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8C8 4.5 5.5 3 3 3.5c1.5.8 3 2.5 3.5 5M15 8c1-3.5 3.5-5 6-4.5-1.5.8-3 2.5-3.5 5"/><path d="M8 9c1-1 2.5-1.5 4-1.5s3 .5 4 1.5l-1.5 7.5a2.5 2.5 0 0 1-5 0L8 9Z"/><path d="M8 10.5 4 12.5l4.7.5M16 10.5l4 2-4.7.5M10.5 12h.01M13.5 12h.01M12 19v2.5"/></svg><b>5 votos</b></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Falta um para fechar dez</h2>
+        <p>A conta quem cria é o admin. Se&nbsp;você&nbsp;ainda&nbsp;não&nbsp;tem&nbsp;a&nbsp;sua, cobra dele no Discord.</p>
+      </div>
+      <div class="ui ui-clube dez" role="img" aria-label="Nove jogadores na fila e um lugar vazio."><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/coxinha.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Coxinha</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/pacoca.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Paçoca</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/jilo.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Jiló</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/torresmo.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Torresmo</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/quindim.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Quindim</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/acaraje.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Acarajé</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/pamonha.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Pamonha</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/cuscuz.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Cuscuz</span><span class="dez__lugar"><img class="cb-avatar" src="/landing/img/invocador/rapadura.svg" width="192" height="192" alt="" loading="lazy" decoding="async">Rapadura</span><span class="dez__lugar dez__lugar--vago"><span class="dez__vaga"></span>Vaga</span></div>
+      <a class="btn btn--primary btn--xl btn--wide" href="/login">Entrar<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="/logo.svg" width="96" height="96" alt="" loading="lazy" decoding="async">Clube do Bolinha</a>
+          <p class="footer__lede">O site das personalizadas da turma.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Séries</h3><ul><li><a href="#series">Placar</a></li><li><a href="#bode">Bode expiatório</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Programinha</h3><ul><li><a href="#programinha">Envio do placar</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Arena</h3><ul><li><a href="#arena">Rodadas</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Ranking</h3><ul><li><a href="#ranking">Prêmios do mês</a></li><li><a href="#classificacao">Classificação</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Clube do Bolinha. Os jogadores e os números desta página são inventados.</span>
+        <span>O Clube do Bolinha não é endossado pela Riot Games e não reflete as opiniões da Riot Games nem de quem produz ou administra as propriedades da Riot. Riot Games e League of Legends são marcas da Riot Games, Inc.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/landing/clube.js"></script>
+<script type="module" src="/landing/assets/system.js"></script>
+<script type="module" src="/landing/assets/motion/motion.js"></script>
+<script type="module" src="/landing/assets/layout/layout.js"></script>
+</body>
+</html>
