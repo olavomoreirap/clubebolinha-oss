@@ -12,6 +12,23 @@ Site para organizar as personalizadas de League of Legends de um grupo do Discor
 - **Ranking e prêmios do mês:** classificação, 15 prêmios e a votação do bode expiatório.
 - **Aviso no Discord:** posta os times sorteados num canal, se você configurar um webhook.
 
+## Rodar com a ajuda de uma IA
+
+Cole este pedido num assistente de IA que consiga rodar comandos no seu computador (Claude Code, Codex, Cursor e parecidos):
+
+```text
+Clone https://github.com/olavomoreirap/clubebolinha-oss e rode o projeto no meu computador.
+
+1. Leia o README.md inteiro antes de continuar.
+2. Veja o que já tenho instalado e o que falta. Pergunte antes de instalar algo.
+3. Siga o README para subir o banco, o back e o front.
+4. Para senhas e chaves, me diga onde colar. Não peça no chat e não grave no git.
+5. Explique para que servem o aviso no Discord e a chave da Riot e pergunte se quero configurar.
+6. No fim, abra o site, confirme que o login funciona e me diga como desligar tudo.
+
+Se algum passo falhar, mostre o erro e a causa antes de tentar outro caminho.
+```
+
 ## O que tem aqui
 
 | Pasta | Conteúdo |
