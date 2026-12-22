@@ -1,0 +1,14 @@
+Clube do Bolinha
+
+A licença MIT (arquivo LICENSE) vale para o código deste projeto. Ela não cobre:
+
+- Artes da Riot Games (ícones de campeões, itens e perfis) em
+  frontend/public/landing/img e em frontend/public/landing/share.jpg.
+- O logo do Clube do Bolinha, em assets, frontend/public e
+  frontend/public/landing/marca, e o personagem Bolinha.
+
+Esses materiais pertencem aos respectivos donos, e este repositório não dá
+permissão para reutilizá-los. Partes de terceiros seguem as licenças listadas
+no README.
+
+Clube do Bolinha não é afiliado à Riot Games nem endossado por ela.

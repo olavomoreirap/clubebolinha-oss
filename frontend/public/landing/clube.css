@@ -111,14 +111,14 @@ html:not([data-motion="off"]) .btn--primary:active { background: #15549f; }
 .cb-avatar { --s: 28px; border-radius: 50%; background-color: var(--cb-line); box-shadow: 0 0 0 1px var(--cb-line); }
 .cb-champ { --s: 32px; border-radius: 6px; background-color: var(--cb-line); }
 img.cb-champ { outline: 1px solid rgb(23 23 23 / .1); outline-offset: -1px; } /* retrato claro não some no branco do card */
-span.cb-avatar { background-image: url("img/invocadores.svg"); background-size: 1664% 104%; background-position: calc((1.04 * var(--i) + .02) * 100% / 15.64) 50%; }
+span.cb-avatar { background-image: url("img/invocadores.webp"); background-size: 1664% 104%; background-position: calc((1.04 * var(--i) + .02) * 100% / 15.64) 50%; }
 span.cb-champ {
-  background-image: url("img/campeoes.svg"); background-size: 416% 312%;
+  background-image: url("img/campeoes.webp"); background-size: 416% 312%;
   background-position: calc((1.04 * var(--x) + .02) * 100% / 3.16) calc((1.04 * var(--y) + .02) * 100% / 2.12);
 }
 .cb-item {
   --s: 24px; border-radius: 6px; background-color: var(--cb-line);
-  background-image: url("img/itens.svg"); background-size: 4056% 104%; background-position: calc((1.04 * var(--i) + .02) * 100% / 39.56) 50%;
+  background-image: url("img/itens.webp"); background-size: 4056% 104%; background-position: calc((1.04 * var(--i) + .02) * 100% / 39.56) 50%;
 }
 .cb-item--none { background: #f4f4f5; box-shadow: var(--cb-ring); }
 .cb-items { display: flex; gap: 4px; }

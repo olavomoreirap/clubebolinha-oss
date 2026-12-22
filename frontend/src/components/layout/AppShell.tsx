@@ -72,7 +72,7 @@ export function AppShell({
         )}
       >
         <div className="flex items-center gap-2.5 px-1">
-          <img src="/logo.svg" alt="" width={32} height={32} className="size-8" />
+          <img src="/logo-96.png" alt="" width={32} height={32} className="size-8" />
           <span className="text-base font-medium text-fu-ink">Clube do Bolinha</span>
         </div>
         <nav aria-label="Principal" className="flex flex-col gap-1">

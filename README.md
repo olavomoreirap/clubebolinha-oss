@@ -1,4 +1,4 @@
-<p align="center"><img src="frontend/public/logo.svg" width="96" alt=""></p>
+<p align="center"><img src="frontend/public/logo-192.png" width="96" alt=""></p>
 
 # Clube do Bolinha
 
@@ -133,7 +133,7 @@ O cron configurado lá chama a tarefa diária, que encerra noites de Arena venci
 
 ## Licença
 
-O código é [MIT](LICENSE). Partes de terceiros seguem as licenças delas:
+A licença [MIT](LICENSE) vale para o código do projeto, **não para as artes da Riot nem para o logo** (veja abaixo). Partes de terceiros seguem as licenças delas:
 
 | Parte | Licença |
 |---|---|
@@ -143,7 +143,16 @@ O código é [MIT](LICENSE). Partes de terceiros seguem as licenças delas:
 | Base de CSS e JS da landing, do taste-skill (`frontend/public/landing/assets`) | [MIT](frontend/public/landing/assets/LICENSE) |
 | Fontes Geist e Geist Mono | [OFL 1.1](frontend/public/landing/marca/Geist-LICENSE.txt) |
 
-O logo, os avatares e os ícones da landing foram desenhados para este projeto. O repositório não inclui arte da Riot: o app busca os ícones de campeões, itens e perfis no Data Dragon enquanto roda. O arquivo `programinha/src/riotgames.crt` é o certificado público que a Riot distribui para validar a API local do jogo.
+### O que a MIT não cobre
+
+Estes arquivos pertencem aos respectivos donos. Estar neste repositório não dá permissão para reutilizá-los:
+
+- **Artes da Riot Games:** os ícones de campeões, itens e perfis em `frontend/public/landing/img` e os que aparecem em `frontend/public/landing/share.jpg`. O app também busca esses ícones no Data Dragon enquanto roda.
+- **Logo do Clube do Bolinha:** os arquivos em `assets`, `frontend/public` (`logo-*.png`, `favicon-32.png` e `apple-touch-icon.png`) e `frontend/public/landing/marca` (`logo-*.webp` e `favicon-32.png`), além do logo que aparece em `share.jpg`. O personagem Bolinha pertence aos donos dos direitos dele.
+
+Se for usar o projeto no seu grupo, troque o logo e confira as regras da Riot para uso das artes.
+
+O arquivo `programinha/src/riotgames.crt` é o certificado público que a Riot distribui para validar a API local do jogo.
 
 ## Aviso legal
 

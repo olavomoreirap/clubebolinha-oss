@@ -9,7 +9,7 @@ export function AuthCard({ title, subtitle, children }: { title: string; subtitl
     >
       <div className="page-enter w-full max-w-sm rounded-[20px] bg-fu-surface p-6 shadow-fu-button ring-1 ring-inset ring-fu-line sm:p-8">
         <div className="mb-6 flex flex-col items-center gap-3 text-center">
-          <img src="/logo.svg" alt="Clube do Bolinha" width={72} height={72} className="size-[72px]" />
+          <img src="/logo-192.png" alt="Clube do Bolinha" width={72} height={72} className="size-[72px]" />
           <div>
             <h1 className="text-xl font-normal text-fu-ink">{title}</h1>
             <p className="mt-1 text-sm text-fu-muted">{subtitle}</p>
