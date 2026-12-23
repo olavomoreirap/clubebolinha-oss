@@ -8,26 +8,30 @@ public sealed class TrayApp : ApplicationContext
     private readonly Icon _gray = MakeIcon(Color.Gray), _green = MakeIcon(Color.SeaGreen);
     private readonly HttpClient _live = Net.CreateLiveClient();
     private readonly HttpClient _site = new() { Timeout = TimeSpan.FromSeconds(20) };
-    private readonly SubmissionQueue _queue = new(Settings.Dir);
-    private readonly MatchTracker _tracker = new();
     private readonly CancellationTokenSource _stop = new();
     private readonly System.Windows.Forms.Timer _timer = new() { Interval = 5000 };
     private readonly ToolStripMenuItem _startup = new("Iniciar com o Windows") { CheckOnClick = true };
+    private readonly Coordinator _coord;
+    private readonly ContextMenuStrip _menu = new();
+    private readonly List<ToolStripItem> _status = [];
     private Settings _cfg = Settings.Load();
-    private DateTime _lastRetry = DateTime.MinValue;
-    private bool _busy;
+    private AskForm? _ask;
+    private bool _reading;
 
     public TrayApp()
     {
-        var menu = new ContextMenuStrip();
+        _coord = new Coordinator(Settings.Dir, _site, () => _cfg, Notify, stop: _stop.Token);
+        _coord.Resumed += id => { if (_ask?.MatchId == id) _ask.Close(); };
+
         var cfg = new ToolStripMenuItem("Configurar...");
         cfg.Click += (_, _) => OpenConfig();
         _startup.Checked = Settings.StartsWithWindows;
         _startup.Click += (_, _) => Settings.SetStartsWithWindows(_startup.Checked);
         var quit = new ToolStripMenuItem("Sair");
-        quit.Click += (_, _) => { _stop.Cancel(); _icon.Visible = false; ExitThread(); };
-        menu.Items.AddRange([cfg, _startup, new ToolStripSeparator(), quit]);
-        _icon.ContextMenuStrip = menu;
+        quit.Click += (_, _) => { _coord.Flush(); _stop.Cancel(); _icon.Visible = false; ExitThread(); };
+        _menu.Items.AddRange([cfg, _startup, new ToolStripSeparator(), quit]);
+        _menu.Opening += (_, _) => RefreshMenu();
+        _icon.ContextMenuStrip = _menu;
         _icon.DoubleClick += (_, _) => OpenConfig();
         SetState(false);
 
@@ -43,59 +47,69 @@ public sealed class TrayApp : ApplicationContext
         {
             _cfg = Settings.Load();
             Notify("Configuração salva.");
+            _ = _coord.DrainAsync();
         }
     }
 
+    /// <summary>Só a leitura do jogo é esperada aqui; envio e ping correm soltos para não atrasar a próxima.</summary>
     private async Task TickAsync()
     {
-        if (_busy) return;
-        _busy = true;
+        if (_reading) return;
+        _reading = true;
         try
         {
             var snapshot = await Net.ReadLiveAsync(_live, _stop.Token);
-            var sub = _tracker.Observe(snapshot);
-            SetState(_tracker.State != TrackerState.NoGame);
-            if (sub is not null) await HandleEndAsync(sub);
-            if (DateTime.UtcNow - _lastRetry > TimeSpan.FromMinutes(1))
-            {
-                _lastRetry = DateTime.UtcNow;
-                await DrainQueueAsync();
-            }
+            if (_stop.IsCancellationRequested) return;
+            _ = _coord.Observe(snapshot);
+            _ = _coord.RetryIfDue();
+            _ = _coord.PingIfDue();
+            SetState(_coord.State != TrackerState.NoGame);
+            _timer.Interval = _coord.ReadFast ? 1000 : 5000;
+            if (_ask is null && _coord.NextToAsk() is { } next) Ask(next);
         }
         catch (OperationCanceledException) { }
-        finally { _busy = false; }
+        finally { _reading = false; }
     }
 
-    private async Task HandleEndAsync(Submission sub)
+    private void Ask(PendingMatch p)
     {
-        var body = MatchTracker.ToBody(sub);
-        if (!_cfg.IsConfigured)
+        _ask?.Close();
+        var form = new AskForm(p);
+        form.FormClosed += (_, _) =>
         {
-            _queue.Add(sub.SubmissionId, body);
-            Notify("Partida terminou, mas falta configurar. Guardei o placar para enviar depois.");
-            return;
-        }
-        var (outcome, msg) = await Net.SendAsync(_site, _cfg, body, _stop.Token);
-        switch (outcome)
-        {
-            case SendOutcome.Sent: Notify("Placar enviado"); break;
-            case SendOutcome.Retry: _queue.Add(sub.SubmissionId, body); Notify(msg); break;
-            default: Notify(msg); break;
-        }
+            if (_ask == form) _ask = null;
+            switch (form.Choice)
+            {
+                case "Discard": _coord.Discard(form.MatchId); break;
+                case { } result: _ = _coord.Answer(form.MatchId, result); break;
+                default: _coord.MarkAsked(form.MatchId); break;
+            }
+            form.Dispose();
+        };
+        _ask = form;
+        form.Show();
     }
 
-    private async Task DrainQueueAsync()
+    /// <summary>No topo do menu: quantos placares faltam, o último motivo e as partidas sem resultado.</summary>
+    private void RefreshMenu()
     {
-        if (!_cfg.IsConfigured) return;
-        foreach (var path in _queue.Pending())
+        foreach (var item in _status) { _menu.Items.Remove(item); item.Dispose(); }
+        _status.Clear();
+
+        var unresolved = _coord.Unresolved;
+        var total = _coord.Queued + unresolved.Count;
+        if (total == 0) return;
+        _status.Add(new ToolStripMenuItem("Placares pendentes: " + total) { Enabled = false });
+        if (_coord.LastReason is { } why)
+            _status.Add(new ToolStripMenuItem(why.Length > 70 ? why[..70] + "..." : why) { Enabled = false, ToolTipText = why });
+        foreach (var p in unresolved)
         {
-            string body;
-            try { body = File.ReadAllText(path); } catch (IOException) { continue; }
-            var (outcome, msg) = await Net.SendAsync(_site, _cfg, body, _stop.Token);
-            if (outcome == SendOutcome.Sent) { _queue.Remove(path); Notify("Placar enviado (da fila)"); }
-            else if (outcome == SendOutcome.Rejected) { _queue.Reject(path); Notify(msg); }
-            else break; // sem rede ou chave ruim: tenta tudo de novo no próximo minuto
+            var item = new ToolStripMenuItem("Quem ganhou? Partida das " + p.Describe());
+            item.Click += (_, _) => Ask(p);
+            _status.Add(item);
         }
+        _status.Add(new ToolStripSeparator());
+        for (var i = 0; i < _status.Count; i++) _menu.Items.Insert(i, _status[i]);
     }
 
     private void SetState(bool inMatch)
@@ -120,7 +134,7 @@ public sealed class TrayApp : ApplicationContext
 
     protected override void Dispose(bool disposing)
     {
-        if (disposing) { _timer.Dispose(); _icon.Dispose(); _live.Dispose(); _site.Dispose(); }
+        if (disposing) { _ask?.Dispose(); _timer.Dispose(); _icon.Dispose(); _live.Dispose(); _site.Dispose(); }
         base.Dispose(disposing);
     }
 }
